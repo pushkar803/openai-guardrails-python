@@ -148,7 +148,7 @@ Explore the examples:
 | --- | --- |
 | [Keyword Filter](https://openai.github.io/openai-guardrails-python/ref/checks/keywords/) | Configured keywords and phrases |
 | [Competitors](https://openai.github.io/openai-guardrails-python/ref/checks/competitors/) | Mentions of configured competitors |
-| [Moderation](https://openai.github.io/openai-guardrails-python/ref/checks/moderation/) | Content flagged by OpenAI's moderation API |
+| [Moderation](https://openai.github.io/openai-guardrails-python/ref/checks/moderation/) | Content flagged by OpenAI moderation, a chat model, or a third-party moderation API |
 | [URL Filter](https://openai.github.io/openai-guardrails-python/ref/checks/urls/) | URLs against domain allowlists or blocklists |
 | [Secret Keys](https://openai.github.io/openai-guardrails-python/ref/checks/secret_keys/) | Potential API keys, secrets, and credentials |
 | [Contains PII](https://openai.github.io/openai-guardrails-python/ref/checks/pii/) | Personally identifiable information |

@@ -296,7 +296,7 @@ for gr in result.output_guardrail_results:
 # Tool guardrails: result.tool_input_guardrail_results, result.tool_output_guardrail_results
 ```
 
-Non-LLM guardrails (URL Filter, Moderation, PII) don't consume tokens and won't have `token_usage` in their info.
+Non-LLM guardrails (URL Filter, PII, and Moderation with the default OpenAI or third-party API provider) don't consume tokens and won't have `token_usage` in their info. Moderation with `provider` set to `"llm"` records chat token usage.
 
 ## Next Steps
 
